@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <title>متجر الكتب | نظام الحماية المتكامل</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-overlay">
+        <div class="login-container">
+            <div class="login-logo">
+                <img src="https://thumbs.dreamstime.com/b/book-store-logo-isolated-white-background-book-store-logo-isolated-white-background-simple-vector-logo-413564703.jpg" alt="شعار المتجر">
+                <h2>دخول المتجر</h2>
+                <p id="form-info" style="font-size: 0.8rem; color: #888; margin-bottom: 15px;">يرجى تسجيل الدخول للمتابعة</p>
+            </div>
+            
+            <form id="login-form">
+                <div class="input-group">
+                    <label>البريد الإلكتروني</label>
+                    <input type="email" id="email" placeholder="example@mail.com" required>
+                </div>
+                <div class="input-group">
+                    <label>كلمة المرور</label>
+                    <input type="password" id="password" placeholder="********" required>
+                </div>
+                <button type="submit" class="login-btn">دخول / تسجيل جديد</button>
+            </form>
+
+            <div class="login-footer">
+                <a href="#" id="forgot-password">نسيت كلمة المرور؟</a>
+            </div>
+            <div id="login-msg"></div>
+        </div>
+    </div>
+
+    <header>
+        <div class="header-inner">
+            <div class="logo-area">
+                <img src="https://thumbs.dreamstime.com/b/book-store-logo-isolated-white-background-book-store-logo-isolated-white-background-simple-vector-logo-413564703.jpg" alt="Logo">
+                <h1>📚 متجر الكتب</h1>
+            </div>
+            <nav>
+                <a href="#">الرئيسية</a>
+                <a href="#books">الكتب</a>
+                <a href="#about">عن المتجر</a>
+                <a href="#" onclick="location.reload()">تسجيل الخروج</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="hero">
+        <h2>مرحباً بك في عالم القراءة</h2>
+        <p>اكتشف آلاف الكتب والروايات الأصلية في مكان واحد</p>
+        <a href="#books" class="hero-btn">تصفح الكتب</a>
+    </div>
+
+    <main>
+        <div class="section-wrapper" id="books">
+            <h2>الكتب المميزة</h2>
+            <div class="books-grid">
+                <div class="book-card">
+                    <img src="https://img.wattpad.com/9358eb7bbf5322eae6e137c8db0d3cad861ea79f/68747470733a2f2f73332e616d617a6f6e6177732e636f6d2f776174747061642d6d656469612d736572766963652f53746f7279496d6167652f34667965725865494578465853513d3d2d3335303032393031312e313439333663313535663639656531373433343631303433333731342e6a7067?s=fit&w=720&h=720" alt="Book">
+                    <div class="book-info">
+                        <h3>Attack on Titan</h3>
+                        <p class="desc">صراع البشرية للنجاة ضد العمالقة</p>
+                        <div class="price-row"><span class="price-new">100$</span></div>
+                        <button class="buy-btn">اشتري الآن</button>
+                    </div>
+                </div>
+                <div class="book-card">
+                    <img src="https://m.media-amazon.com/images/I/81YkqyaFVEL._AC_UF1000,1000_QL80_.jpg" alt="Book">
+                    <div class="book-info">
+                        <h3>One Piece</h3>
+                        <p class="desc">مغامرات البحث عن أعظم كنز في التاريخ</p>
+                        <div class="price-row"><span class="price-new">75$</span></div>
+                        <button class="buy-btn">اشتري الآن</button>
+                    </div>
+                </div>
+                <div class="book-card">
+                    <img src="https://m.media-amazon.com/images/I/71aFt4+OTOL._AC_UF1000,1000_QL80_.jpg" alt="Book">
+                    <div class="book-info">
+                        <h3>Naruto</h3>
+                        <p class="desc">رحلة صبي النينجا ليصبح قائد قريته</p>
+                        <div class="price-row"><span class="price-new">80$</span></div>
+                        <button class="buy-btn">اشتري الآن</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-row" id="about">
+            <div class="main-content">
+                <div class="section-wrapper">
+                    <h2>ساعات العمل</h2>
+                    <table>
+                        <tr><th>اليوم</th><th>الساعات</th></tr>
+                        <tr><td>السبت</td><td>9 ص — 9 م</td></tr>
+                        <tr><td>الأحد</td><td>9 ص — 9 م</td></tr>
+                        <tr><td>الاثنين</td><td>9 ص — 9 م</td></tr>
+                        <tr><td>الثلاثاء</td><td>9 ص — 9 م</td></tr>
+                        <tr><td>الأربعاء</td><td>9 ص — 9 م</td></tr>
+                        <tr><td>الخميس</td><td>9 ص — 6 م</td></tr>
+                        <tr><td>الجمعة</td><td style="color:#ff4d4d">مغلق</td></tr>
+                    </table>
+                </div>
+            </div>
+
+            <aside>
+                <h3>تصنيفات الكتب</h3>
+                <ol>
+                    <li>مغامرات</li>
+                    <li>رومانسي</li>
+                    <li>بوليسي</li>
+                    <li>فانتازيا</li>
+                </ol>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <p>📧 للتواصل: mariealyuossif@gmail.com</p>
+        <p>📞 الهاتف: 01012345678</p>
+        <p>🌐 الموقع: www.bookstore.com</p>
+        <p>📍 العنوان: 123 شارع الكتب، القاهرة، مصر</p>
+        <p>البريد الإلكتروني: heshammahran290@gmail.com</p>
+        <p>جميع الحقوق محفوظة &copy; 2026</p>
+    </footer>
+
+    <script>
+        const loginForm = document.getElementById('login-form');
+        const loginOverlay = document.getElementById('login-overlay');
+        const msgBox = document.getElementById('login-msg');
+        const forgotBtn = document.getElementById('forgot-password');
+
+        // 1. نظام الدخول والتسجيل
+        loginForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const storedPass = localStorage.getItem(email);
+
+            if (storedPass) {
+                if (storedPass === password) {
+                    msgBox.style.color = "#4CAF50";
+                    msgBox.innerText = "أهلاً بك مجدداً! جاري التحميل...";
+                    setTimeout(() => loginOverlay.style.display = 'none', 1000);
+                } else {
+                    msgBox.style.color = "#ff4d4d";
+                    msgBox.innerText = "كلمة المرور غير صحيحة!";
+                }
+            } else {
+                localStorage.setItem(email, password);
+                msgBox.style.color = "#ffda79";
+                msgBox.innerText = "تم إنشاء حسابك بنجاح! مرحباً بك.";
+                setTimeout(() => loginOverlay.style.display = 'none', 1200);
+            }
+        });
+
+        // 2. نظام استعادة كلمة المرور (محاكاة)
+        forgotBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            const email = document.getElementById('email').value;
+
+            if (!email) {
+                alert("يرجى إدخال بريدك الإلكتروني أولاً في الحقل المخصص.");
+                return;
+            }
+
+            const storedPass = localStorage.getItem(email);
+            if (!storedPass) {
+                alert("هذا البريد غير مسجل لدينا!");
+                return;
+            }
+
+            // إنشاء كود عشوائي
+            const code = Math.floor(1000 + Math.random() * 9000);
+            alert("تم إرسال كود التغيير إلى بريدك (للتجربة الكود هو: " + code + ")");
+
+            const userCode = prompt("أدخل كود التحقق المكون من 4 أرقام:");
+            if (userCode == code) {
+                const newPass = prompt("أدخل كلمة المرور الجديدة:");
+                if (newPass) {
+                    localStorage.setItem(email, newPass);
+                    alert("تم تحديث كلمة المرور بنجاح! يمكنك الدخول الآن.");
+                }
+            } else {
+                alert("الكود الذي أدخلته غير صحيح!");
+            }
+        });
+    </script>
+</body>
+</html>
